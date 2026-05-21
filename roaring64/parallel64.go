@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"runtime"
 
-	"github.com/RoaringBitmap/roaring/v2"
+	"github.com/authzed/roaring/v2"
 )
 
 var defaultWorkerCount = runtime.NumCPU()
